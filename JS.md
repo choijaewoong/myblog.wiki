@@ -36,9 +36,9 @@ var myString = new String('foo');
 console.log(myString); // String{"foo"}
 ```
 
-### 네이티브 객체 (내장 객체)
+### 내장 객체 (Native Object)
 
-자바스크립트의 네이티브 객체(내장 객체)는 다음과 같다.
+자바스크립트의 내장 객체는 다음과 같다.
 ```javascript
 // Number()
 var myNumber = new Number(29);
@@ -74,8 +74,68 @@ var myDate = new Date();
 // Error()
 var myError = new Error('Crap!');
 ```
-- 네이티브 생성자 함수와 `new`키워드를 사용하면 해당 네이티브 객체의 인스턴스를 생성할 수 있다.
-- `new`키워드를 사용하지 않고 네이티브 객체값을 만들 수 있는 `리터럴` 표현 방식이 있다. 두 방식 모두 동일한 
+- 네이티브 생성자 함수와 `new`키워드를 사용하면 해당 내장 객체의 인스턴스를 생성할 수 있다.
+- `new`키워드를 사용하지 않고 `리터럴` 표현 방식을 사용해 내장 객체값을 만들 수도 있다.
 
 
+### 원시값 (primitive value)
 
+숫자, 문자열, 불리언 값, null, undefined 같은 더 이상 단순화 할 수 없는 값들을 원시값이라 한다.
+```javascript
+// 원시값
+var myString = 'string';
+var myNumber = 10;
+var myBoolean = false;
+var myNull = null;
+var myUndefined = undefined;
+
+console.log(typeof myString); // string
+console.log(typeof myNumber); // number
+console.log(typeof myBoolean); // boolean
+console.log(typeof myNull); // object
+console.log(typeof myUndefined); // undefined
+console.log(typeof myObject); // object
+
+myString.toString(); // "string"
+myNumber.toString(); // "10"
+myBoolean.toString(); // "false"
+```
+- 원시값들은 객체가 아님을 알 수 있다.
+- `typeof null` 의 결과가 `object` 이지만 null은 객체가 아니라 원시값이며, 수정될 수 없는 이유로 `object`를 출력하는 것 뿐이다. 비어있는 객체를 표현하기 위함이라 생각하면 쉽다.
+- 문자열, 숫자, 불리언 원시값을 객체처럼 다루면 객체로 변환되어 동작한 뒤 다시 원시값으로 돌아온다.
+
+원시값은 값 그대로를 저장하고 조작된다. 원시값을 저장하고 있는 변수를 다른 변수에 복사할 경우, 그 변수를 참조하는 것이 아닌 값을 복사해 가져오게 된다. 또한 원시값은 값 자체를 비교한다. 
+```javascript
+// 값 복사
+var myString = 'foo';
+var myStringCopy = myString;
+
+var myString = 'bar';
+
+console.log(myString, myStringCopy); // bar foo
+
+// 값 비교
+var a = 10;
+var b = 10;
+var c = new Number(10);
+var d = new Number(10);
+var e = d;
+
+console.log(a === b); // true
+console.log(a === c); // false
+console.log(c === d); // false
+console.log(d === e); // true
+```
+
+### 복합 객체 
+
+```javascript
+// 복합 객체
+var myObject = {
+    myString: 'string',
+    myNumber: 10,
+    myBoolean: false,
+    myNull: null,
+    myUndefined: undefined
+}
+```
