@@ -13,7 +13,7 @@ console.log(a); // {name:'choijaewoong', age:29}
 ```
 - a 는 object() 객체이다. Object() 생성자 함수를 호출하여 a라는 이름의 빈 객체를 생성하였다.
 
-생성자 함수의 역할은 같은 값과 동작을 공유하는 여러개의 객체를 만드는 것에 있다. 객체를 만드는 틀이라고 생각하면 된다.
+생성자 함수의 역할은 같은 값과 동작을 공유하는 여러개의 객체를 만드는 것에 있다. 객체를 만드는 틀이라고 할 수 있다.
 하나의 생성자함수로 `new` 키워드를 사용하여 새로운 객체를 만들게 되면, 생성자 함수 내에 있는 this 값은 새로 만들어진 객체를 가리킨다. 새로 만들어진 객체는 생성자 함수의 인스턴스라고도 부른다.
 ```javascript
 var Person = function(name, age) {
@@ -38,15 +38,42 @@ console.log(myString); // String{"foo"}
 
 ### 네이티브 객체
 
-- Number()
-- String()
-- Boolean()
-- Object()
-- Array()
-- Function()
-- Data()
-- RegExp()
-- Error()
+```javascript
+// Number()
+var myNumber = new Number(29);
+var myNumberLiteral = 23;
+
+// String()
+var myString = new String('foo');`
+var myStringLiteral = 'foo';`
+
+// Boolean()
+var myBoolean = new Boolean(true);
+var myBooleanLiteral = true;
+
+// Object()
+var myObject = new Object();
+var myObjectLiteral = {};
+
+// Array()
+var myArray = new Array('foo', 'bar');
+var myArrayLiteral = ['foo', 'bar'];
+
+// Function()
+var myFunction = new Function("x", "y", "return x*y");
+var myFunctionLiteral = function(x,y) {return x*y};
+
+// RegExp()
+var myRegExp = new RegExp('\bt[a-z]+\b');
+var myRegExpLiteral = /\bt[a-z]+\b/;
+
+// Data()
+var myDate = new Date();
+
+// Error()
+var myError = new Error('Crap!');
+```
+
 
 
 
