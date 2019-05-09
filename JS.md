@@ -128,7 +128,7 @@ console.log(d === e); // true
 ```
 
 ### 복합 객체 
-
+Object(),  Array(), Function(), Date(), Error(), RegExp() 같은 내장 객체들은 한 개 이상의 원시값이나 복합 객체를 저장할 수 있다.
 ```javascript
 // 복합 객체
 var myObject = {
@@ -138,4 +138,6 @@ var myObject = {
     myNull: null,
     myUndefined: undefined
 }
+
+var myArray = ['string', 10, false, null, undefined];
 ```
