@@ -45,8 +45,8 @@ var myNumber = new Number(29);
 var myNumberLiteral = 23;
 
 // String()
-var myString = new String('foo');`
-var myStringLiteral = 'foo';`
+var myString = new String('foo');
+var myStringLiteral = 'foo';
 
 // Boolean()
 var myBoolean = new Boolean(true);
