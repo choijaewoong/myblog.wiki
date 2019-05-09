@@ -152,9 +152,10 @@ myObject.foo = 'bar';
 console.log(myObject, myObjectCopy); // {foo: "bar"} {foo: "bar"}
 
 var myArray = [1, 2, 3];
-var myArrayCopy = myArray;
-myArrayCopy[1] = 0;
-console.log(myArray, myArrayCopy); // [1, 0, 3] [1, 0, 3]
+var arrayPointer = myArray;
+var arrayPointer2 = arrayPointer;
+myArray[1] = 0;
+console.log(myArray, arrayPointer, arrayPointer2); // [1, 0, 3] [1, 0, 3] [1, 0, 3]
 
 //복합 객체 비교
 var a = {foo: 'bar'};
