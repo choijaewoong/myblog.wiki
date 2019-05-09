@@ -141,3 +141,25 @@ var myObject = {
 
 var myArray = ['string', 10, false, null, undefined];
 ```
+
+복합 객체는 참조에 의해 저장되고 조작된다. 
+복합 객체를 저장하고 있는 변수를 다른 변수가 복사할 경우, 객체 자체를 복사하는 것이 아닌 객체의 주소를 복사하게 된다.
+또한 복합객체를 비교할 때 같은 객체를 참조하고 있는 지를 비교한다.
+```javascript
+var myObject = {};
+var myObjectCopy = myObject;
+myObject.foo = 'bar';
+console.log(myObject, myObjectCopy); // {foo: "bar"} {foo: "bar"}
+
+var myArray = [1, 2, 3];
+var myArrayCopy = myArray;
+myArrayCopy[1] = 0;
+console.log(myArray, myArrayCopy); // [1, 0, 3] [1, 0, 3]
+
+//복합 객체 비교
+var a = {foo: 'bar'};
+var b = {foo: 'bar'};
+var c = b;
+console.log(a === b); // false
+console.log(b === c); // true
+```
