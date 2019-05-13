@@ -94,7 +94,6 @@ console.log(typeof myNumber); // number
 console.log(typeof myBoolean); // boolean
 console.log(typeof myNull); // object
 console.log(typeof myUndefined); // undefined
-console.log(typeof myObject); // object
 
 myString.toString(); // "string"
 myNumber.toString(); // "10"
@@ -164,3 +163,4 @@ var c = b;
 console.log(a === b); // false
 console.log(b === c); // true
 ```
+
