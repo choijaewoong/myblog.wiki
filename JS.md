@@ -42,7 +42,7 @@ console.log(myString); // String{"foo"}
 ```javascript
 // Number()
 var myNumber = new Number(29);
-var myNumberLiteral = 23;
+var myNumberLiteral = 29;
 
 // String()
 var myString = new String('foo');
