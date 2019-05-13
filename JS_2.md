@@ -3,34 +3,41 @@
 ```javascript
 var myNumber = new Number(29);
 var myNumberL = 29; 
-console.log(myNumber.constructor === Number, myNumberL.constructor === Number); // true true
+console.log(myNumber.constructor === Number); // true
+console.log(myNumberL.constructor === Number); // true
 
 var myString = new String('jaewoong');
 var myStringL = 'jaewoong';
-console.log(myString.constructor === String, myStringL.constructor === String); // true true
+console.log(myString.constructor === String); // true
+console.log(myStringL.constructor === String); // true
 
 var myBoolean = new Boolean('false');
 var myBooleanL = false;
-console.log(myBoolean.constructor === Boolean, myBooleanL.constructor === Boolean); // true true
+console.log(myBoolean.constructor === Boolean); // true
+console.log(myBooleanL.constructor === Boolean); // true
 
 var myObject = new Object();
 var myObjectL = {};
-console.log(myObject.constructor === Object, myObjectL.constructor === Object); // true true
+console.log(myObject.constructor === Object); // true
+console.log(myObjectL.constructor === Object); // true
 
 var myArray = new Array();
 var myArrayL = [];
-console.log(myArray.constructor === Array, myArrayL.constructor === Array); // true true
+console.log(myArray.constructor === Array); // true
+console.log(myArrayL.constructor === Array); // true
 
 var myFunction = new Function();
 var myFunctionL = function() {};
-console.log(myFunction.constructor === Function, myFunctionL.constructor === Function); // true true
+console.log(myFunction.constructor === Function); // true
+console.log(myFunctionL.constructor === Function);  // true
 
 var myDate = new Date();
 console.log(myDate.constructor === Date ); // true
 
 var myRegExp = new RegExp('\bt[a-z]+\b');
 var myRegExpL = /\bt[a-z]+\b/;
-console.log(myRegExp.constructor === RegExp, myRegExpL.constructor === RegExp); // true true
+console.log(myRegExp.constructor === RegExp); // true
+console.log(myRegExpL.constructor === RegExp); // true
 
 var myError = new Error();
 console.log(myError.constructor === Error);  // true
