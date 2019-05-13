@@ -42,3 +42,13 @@ console.log(myRegExpL.constructor === RegExp); // true
 var myError = new Error();
 console.log(myError.constructor === Error);  // true
 ```
+사용자 정의 객체 또한 constructor 속성을 가진다.
+```javascript
+var Person = function Person() { return "I'm smith."; };
+var smith = new Person();
+console.log(smith.constructor === Person); // true
+```
+- constructor 속성을 통해 사용자 정의 생성자 함수의 이름을 알기 위해서는 생성자 함수를 만들때 실제 이름을 포함 해야한다. ( `var Person = function Person(){};`)
+
+
+
