@@ -2,35 +2,35 @@
 
 ```javascript
 var myObject = {
- 	inner1: {
-		inner1_1: {foo: 'bar'},
-		inner1_2: {},
+    inner1: {
+	inner1_1: {foo: 'bar'},
+        inner1_2: {},
     },
-	inner2: {   
-		inner2_1: {}		
+    inner2: {   
+	inner2_1: {}		
     }
 };
 
 var myArray = [ 1, [1,2], [1, [1,2]], [[[]]]];
 
 var myFunction = function() {
+    var inner = function() {
 	var inner = function() {
-		var inner = function() {
 			
         };
     };
 };
 
 var myComplex = {
-	innerArray: [{
+    innerArray: [{
         foo: 'bar',
         bar: 'foo',
         func: function() {
             return this.foo + this.bar;
-        }}		
-	],
-	innerFunc: function() {
-		return 'bye';
+        }
+    }],
+    innerFunc: function() {
+	return 'bye';
     }
 };
 
