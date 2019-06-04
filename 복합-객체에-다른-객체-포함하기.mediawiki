@@ -34,5 +34,7 @@ var myComplex = {
     }
 };
 
+console.log(myObject.inner1.inner1_1.foo); // bar
+console.log(myArray[2][1][1]); // 6
 console.log(myComplex.innerArray[0].func()) // barfoo
 ```
